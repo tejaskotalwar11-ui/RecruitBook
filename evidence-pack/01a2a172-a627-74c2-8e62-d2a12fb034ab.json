@@ -1,0 +1,13 @@
+{
+  "session_id": "01a2a172-a627-74c2-8e62-d2a12fb034ab",
+  "source_filename": "rollout-2026-12-23T11-19-35-01a2a172-a627-74c2-8e62-d2a12fb034ab.jsonl",
+  "first_timestamp": "2026-12-23T05:49:35.149Z",
+  "last_timestamp": "2026-12-23T05:49:35.193Z",
+  "models": [],
+  "efforts": [],
+  "last_recorded_cumulative_usage": {},
+  "turn_settings": [],
+  "completed_turns": [],
+  "tool_call_counts": {},
+  "messages": []
+}

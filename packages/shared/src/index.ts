@@ -1,0 +1,11 @@
+export const modules = ["dashboard", "candidates", "clients", "requirements", "submissions", "screening", "interviews", "tasks", "reports", "team", "settings"] as const;
+export type Module = typeof modules[number];
+export const actions = ["view", "create", "edit", "delete", "export", "import", "assign", "approve", "manage"] as const;
+export type Action = typeof actions[number];
+export type Permission = `${Module}:${Action}`;
+export type Scope = "organization" | "team" | "assigned" | "own" | "client";
+export type MembershipRole = "owner" | "admin" | "hr_manager" | "team_lead" | "recruiter" | "finance_manager" | "client" | "candidate";
+export type TenantRecord = { tenantId: string; createdAt: string; updatedAt: string };
+export type Page<T> = { items: T[]; page: number; limit: number; total: number; pages: number };
+export type CandidateStatus = "active" | "inactive" | "placed" | "archived";
+export type SubmissionStatus = "draft" | "submitted" | "under_review" | "shortlisted" | "interview" | "selected" | "offered" | "joined" | "rejected" | "on_hold" | "withdrawn";

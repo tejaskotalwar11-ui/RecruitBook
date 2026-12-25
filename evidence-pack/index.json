@@ -1,0 +1,502 @@
+[
+  {
+    "session_id": "01a278be-d66c-73d1-85df-8e9d5c7efa55",
+    "source_filename": "rollout-2026-12-15T13-59-21-01a278be-d66c-73d1-85df-8e9d5c7efa55_01a278d2-0d6e-7060-9c58-ea011095e296.jsonl",
+    "first_timestamp": "2026-12-15T08:29:21.662Z",
+    "last_timestamp": "2026-12-23T06:17:41.537Z",
+    "models": [
+      "gpt-6-luna"
+    ],
+    "efforts": [
+      "medium"
+    ],
+    "last_recorded_cumulative_usage": {
+      "input_tokens": 25862390,
+      "cached_input_tokens": 25441187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 155489,
+      "reasoning_output_tokens": 39426,
+      "total_tokens": 26017879
+    },
+    "turn_settings": [
+      {
+        "timestamp": "2026-12-15T08:29:23.378Z",
+        "turn_id": "01a278d2-0f38-72c3-bcf2-ba915dfd70e2",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-15T08:29:37.647Z",
+        "turn_id": "01a278d2-4b20-75d2-9c98-9c96920e45c0",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-15T08:53:18.042Z",
+        "turn_id": "01a278e7-f761-7ec1-9ce7-64d617881448",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-15T08:55:14.426Z",
+        "turn_id": "01a278e9-be2c-7a61-85f4-3c5aabb11f66",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-15T08:56:54.710Z",
+        "turn_id": "01a278eb-461a-7102-88f2-97d69502dcb2",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-15T08:57:02.938Z",
+        "turn_id": "01a278eb-6635-75d3-bc38-b456115d3603",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T07:16:46.054Z",
+        "turn_id": "01a29c9c-1a1f-7481-ac21-5330be9a2317",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T07:26:58.455Z",
+        "turn_id": "01a29ca5-7293-7562-99ba-0a8b729708d8",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T07:30:19.546Z",
+        "turn_id": "01a29ca8-846a-79b2-9010-226e6aa17cb2",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:11:14.197Z",
+        "turn_id": "01a29ccd-f8fd-7461-9e99-c17cd9bd3271",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:14:04.469Z",
+        "turn_id": "01a29cd0-921e-79a1-b6ee-a9e3fb69c104",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:34:18.319Z",
+        "turn_id": "01a29ce3-17aa-79b1-856a-9f61d9020b27",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:35:52.203Z",
+        "turn_id": "01a29ce4-8682-7e30-a88b-74918310d938",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:36:14.971Z",
+        "turn_id": "01a29ce4-df71-7b53-a3a4-81e00428900d",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T09:01:22.668Z",
+        "turn_id": "01a29ce4-df71-7b53-a3a4-81e00428900d",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T05:49:36.286Z",
+        "turn_id": "01a2a172-a7a8-7db1-ab7d-0a6e15b3ccd0",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T05:52:38.534Z",
+        "turn_id": "01a2a175-71f0-7c23-ae76-988abc48ce19",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:06:31.719Z",
+        "turn_id": "01a2a182-2892-7580-aac9-654d19fd5e04",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:06:49.444Z",
+        "turn_id": "01a2a182-6dd5-7212-8e4a-034aa27b0b7d",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:17:18.115Z",
+        "turn_id": "01a2a18c-0582-7673-bae6-609469022ae0",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      }
+    ],
+    "completed_turns": [
+      {
+        "turn_id": "01a278d2-0f38-72c3-bcf2-ba915dfd70e2",
+        "started_at": 1797323362,
+        "completed_at": 1797323371,
+        "duration_ms": 9271,
+        "time_to_first_token_ms": 4662
+      },
+      {
+        "turn_id": "01a278d2-4b20-75d2-9c98-9c96920e45c0",
+        "started_at": 1797323377,
+        "completed_at": 1797323704,
+        "duration_ms": 327380,
+        "time_to_first_token_ms": 1363
+      },
+      {
+        "turn_id": "01a278e7-f761-7ec1-9ce7-64d617881448",
+        "started_at": 1797324797,
+        "completed_at": 1797324859,
+        "duration_ms": 61630,
+        "time_to_first_token_ms": 8898
+      },
+      {
+        "turn_id": "01a278e9-be2c-7a61-85f4-3c5aabb11f66",
+        "started_at": 1797324914,
+        "completed_at": 1797324940,
+        "duration_ms": 25744,
+        "time_to_first_token_ms": 12309
+      },
+      {
+        "turn_id": "01a278eb-461a-7102-88f2-97d69502dcb2",
+        "started_at": 1797325014,
+        "completed_at": 1797325019,
+        "duration_ms": 5285,
+        "time_to_first_token_ms": 1217
+      },
+      {
+        "turn_id": "01a278eb-6635-75d3-bc38-b456115d3603",
+        "started_at": 1797325022,
+        "completed_at": 1797328577,
+        "duration_ms": 3554646,
+        "time_to_first_token_ms": 8211
+      },
+      {
+        "turn_id": "01a29c9c-1a1f-7481-ac21-5330be9a2317",
+        "started_at": 1797923805,
+        "completed_at": 1797924112,
+        "duration_ms": 306692,
+        "time_to_first_token_ms": 21900
+      },
+      {
+        "turn_id": "01a29ca8-846a-79b2-9010-226e6aa17cb2",
+        "started_at": 1797924619,
+        "completed_at": 1797926521,
+        "duration_ms": 1902024,
+        "time_to_first_token_ms": 8331
+      },
+      {
+        "turn_id": "01a29ccd-f8fd-7461-9e99-c17cd9bd3271",
+        "started_at": 1797927074,
+        "completed_at": 1797927222,
+        "duration_ms": 148334,
+        "time_to_first_token_ms": 14408
+      },
+      {
+        "turn_id": "01a29cd0-921e-79a1-b6ee-a9e3fb69c104",
+        "started_at": 1797927244,
+        "completed_at": 1797928008,
+        "duration_ms": 764515,
+        "time_to_first_token_ms": 6334
+      },
+      {
+        "turn_id": "01a29ce3-17aa-79b1-856a-9f61d9020b27",
+        "started_at": 1797928458,
+        "completed_at": 1797928540,
+        "duration_ms": 82451,
+        "time_to_first_token_ms": 8888
+      },
+      {
+        "turn_id": "01a29ce4-8682-7e30-a88b-74918310d938",
+        "started_at": 1797928552,
+        "completed_at": 1797928560,
+        "duration_ms": 8739,
+        "time_to_first_token_ms": 1527
+      },
+      {
+        "turn_id": "01a2a172-a7a8-7db1-ab7d-0a6e15b3ccd0",
+        "started_at": 1798004975,
+        "completed_at": 1798005048,
+        "duration_ms": 73234,
+        "time_to_first_token_ms": 8408
+      },
+      {
+        "turn_id": "01a2a175-71f0-7c23-ae76-988abc48ce19",
+        "started_at": 1798005158,
+        "completed_at": 1798005213,
+        "duration_ms": 54869,
+        "time_to_first_token_ms": 51275
+      },
+      {
+        "turn_id": "01a2a182-2892-7580-aac9-654d19fd5e04",
+        "started_at": 1798005991,
+        "completed_at": 1798006003,
+        "duration_ms": 11447,
+        "time_to_first_token_ms": 5086
+      },
+      {
+        "turn_id": "01a2a182-6dd5-7212-8e4a-034aa27b0b7d",
+        "started_at": 1798006009,
+        "completed_at": 1798006030,
+        "duration_ms": 20922,
+        "time_to_first_token_ms": 3178
+      },
+      {
+        "turn_id": "01a2a18c-0582-7673-bae6-609469022ae0",
+        "started_at": 1798006638,
+        "completed_at": 1798006661,
+        "duration_ms": 23470,
+        "time_to_first_token_ms": 17100
+      }
+    ],
+    "tool_call_counts": {
+      "exec": 161,
+      "request_user_input_async": 2
+    },
+    "message_count": 65,
+    "file": "01a278be-d66c-73d1-85df-8e9d5c7efa55"
+  },
+  {
+    "session_id": "01a29c99-e8f7-7ac1-bd97-1af4da437b63",
+    "source_filename": "rollout-2026-12-22T12-44-22-01a29c99-e8f7-7ac1-bd97-1af4da437b63.jsonl",
+    "first_timestamp": "2026-12-22T08:54:10.967Z",
+    "last_timestamp": "2026-12-22T08:56:26.360Z",
+    "models": [
+      "codex-auto-review"
+    ],
+    "efforts": [
+      "low"
+    ],
+    "last_recorded_cumulative_usage": {
+      "input_tokens": 58262,
+      "cached_input_tokens": 33343,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 233,
+      "reasoning_output_tokens": 197,
+      "total_tokens": 58495
+    },
+    "turn_settings": [
+      {
+        "timestamp": "2026-12-22T08:54:11.092Z",
+        "turn_id": "01a29cf5-4b0d-7fc3-8578-6aa2546146d4",
+        "model": "codex-auto-review",
+        "effort": "low",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-22T08:56:21.560Z",
+        "turn_id": "01a29cf7-48f9-7f53-9d32-8b4e7e8f67e4",
+        "model": "codex-auto-review",
+        "effort": "low",
+        "cwd": "D:\\RecruitBook"
+      }
+    ],
+    "completed_turns": [
+      {
+        "turn_id": "01a29cf5-4b0d-7fc3-8578-6aa2546146d4",
+        "started_at": 1797929650,
+        "completed_at": 1797929655,
+        "duration_ms": 4943,
+        "time_to_first_token_ms": 4578
+      },
+      {
+        "turn_id": "01a29cf7-48f9-7f53-9d32-8b4e7e8f67e4",
+        "started_at": 1797929781,
+        "completed_at": 1797929786,
+        "duration_ms": 4834,
+        "time_to_first_token_ms": 4598
+      }
+    ],
+    "tool_call_counts": {},
+    "message_count": 5,
+    "file": "01a29c99-e8f7-7ac1-bd97-1af4da437b63"
+  },
+  {
+    "session_id": "01a2a172-a627-74c2-8e62-d2a12fb034ab",
+    "source_filename": "rollout-2026-12-23T11-19-35-01a2a172-a627-74c2-8e62-d2a12fb034ab.jsonl",
+    "first_timestamp": "2026-12-23T05:49:35.149Z",
+    "last_timestamp": "2026-12-23T05:49:35.193Z",
+    "models": [],
+    "efforts": [],
+    "last_recorded_cumulative_usage": {},
+    "turn_settings": [],
+    "completed_turns": [],
+    "tool_call_counts": {},
+    "message_count": 0,
+    "file": "01a2a172-a627-74c2-8e62-d2a12fb034ab"
+  },
+  {
+    "session_id": "01a278be-d66c-73d1-85df-8e9d5c7efa55",
+    "source_filename": "rollout-2026-12-23T11-47-46-01a278be-d66c-73d1-85df-8e9d5c7efa55_01a2a18c-7599-7ff1-85b4-19a67c3f707e.jsonl",
+    "first_timestamp": "2026-12-23T06:17:46.652Z",
+    "last_timestamp": "2026-12-25T15:39:16.269Z",
+    "models": [
+      "gpt-6-luna"
+    ],
+    "efforts": [
+      "medium"
+    ],
+    "last_recorded_cumulative_usage": {
+      "input_tokens": 27658292,
+      "cached_input_tokens": 27066579,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 162198,
+      "reasoning_output_tokens": 39574,
+      "total_tokens": 27820490
+    },
+    "turn_settings": [
+      {
+        "timestamp": "2026-12-23T06:17:47.762Z",
+        "turn_id": "01a2a18c-77b6-73e1-bdaf-e027e13e59c1",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:18:11.951Z",
+        "turn_id": "01a2a18c-d7e1-72a1-aaed-ae023039131b",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:21:07.303Z",
+        "turn_id": "01a2a18f-84e6-7063-91bc-f7901eda433d",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T06:21:47.711Z",
+        "turn_id": "01a2a190-2301-79a1-9894-403f213960ef",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-23T10:25:21.422Z",
+        "turn_id": "01a2a26f-1d23-75c1-a808-5dd84ef450f8",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      },
+      {
+        "timestamp": "2026-12-25T15:38:01.635Z",
+        "turn_id": "01a2adda-1979-7422-9ec2-617d03f93b9d",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "cwd": "D:\\RecruitBook"
+      }
+    ],
+    "completed_turns": [
+      {
+        "turn_id": "01a2a18c-77b6-73e1-bdaf-e027e13e59c1",
+        "started_at": 1798006667,
+        "completed_at": 1798006679,
+        "duration_ms": 11802,
+        "time_to_first_token_ms": 9237
+      },
+      {
+        "turn_id": "01a2a18c-d7e1-72a1-aaed-ae023039131b",
+        "started_at": 1798006691,
+        "completed_at": 1798006769,
+        "duration_ms": 77562,
+        "time_to_first_token_ms": 1756
+      },
+      {
+        "turn_id": "01a2a18f-84e6-7063-91bc-f7901eda433d",
+        "started_at": 1798006867,
+        "completed_at": 1798006900,
+        "duration_ms": 33539,
+        "time_to_first_token_ms": 14266
+      },
+      {
+        "turn_id": "01a2a26f-1d23-75c1-a808-5dd84ef450f8",
+        "started_at": 1798021520,
+        "completed_at": 1798021579,
+        "duration_ms": 58346,
+        "time_to_first_token_ms": 5834
+      }
+    ],
+    "tool_call_counts": {
+      "exec": 21,
+      "wait": 1
+    },
+    "message_count": 14,
+    "file": "01a278be-d66c-73d1-85df-8e9d5c7efa55"
+  },
+  {
+    "session_id": "01a2a18c-76b5-7f83-bc44-e036c426532e",
+    "source_filename": "rollout-2026-12-23T11-47-46-01a2a18c-76b5-7f83-bc44-e036c426532e.jsonl",
+    "first_timestamp": "2026-12-23T06:17:46.938Z",
+    "last_timestamp": "2026-12-23T06:17:46.992Z",
+    "models": [],
+    "efforts": [],
+    "last_recorded_cumulative_usage": {},
+    "turn_settings": [],
+    "completed_turns": [],
+    "tool_call_counts": {},
+    "message_count": 0,
+    "file": "01a2a18c-76b5-7f83-bc44-e036c426532e"
+  },
+  {
+    "session_id": "01a2a26f-1b08-7fe1-97ed-832e713b73cf",
+    "source_filename": "rollout-2026-12-23T15-55-20-01a2a26f-1b08-7fe1-97ed-832e713b73cf.jsonl",
+    "first_timestamp": "2026-12-23T10:25:20.142Z",
+    "last_timestamp": "2026-12-23T10:25:20.179Z",
+    "models": [],
+    "efforts": [],
+    "last_recorded_cumulative_usage": {},
+    "turn_settings": [],
+    "completed_turns": [],
+    "tool_call_counts": {},
+    "message_count": 0,
+    "file": "01a2a26f-1b08-7fe1-97ed-832e713b73cf"
+  },
+  {
+    "session_id": "01a2adda-1457-7242-89d4-a293f68a9551",
+    "source_filename": "rollout-2026-12-25T21-08-00-01a2adda-1457-7242-89d4-a293f68a9551.jsonl",
+    "first_timestamp": "2026-12-25T15:38:00.156Z",
+    "last_timestamp": "2026-12-25T15:38:00.222Z",
+    "models": [],
+    "efforts": [],
+    "last_recorded_cumulative_usage": {},
+    "turn_settings": [],
+    "completed_turns": [],
+    "tool_call_counts": {},
+    "message_count": 0,
+    "file": "01a2adda-1457-7242-89d4-a293f68a9551"
+  }
+]
